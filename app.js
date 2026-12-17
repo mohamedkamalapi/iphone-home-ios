@@ -367,7 +367,7 @@
       "</div>" +
 
       '<div class="g k2" style="margin-bottom:12px">' +
-        '<div class="c"><small>المبيعات والمصاريف · آخر ٧ أيام</small><div class="bars">' + bars + '</div><div class="bars"><div class="lb">' + barsLb + '</div></div>' +
+        '<div class="c"><small>المبيعات والمصاريف · آخر ٧ أيام</small><div class="bars">' + bars + '</div><div class="bars-lb">' + barsLb + '</div>' +
           '<div class="legend"><span><em style="background:var(--bl)"></em>مبيعات</span><span><em style="background:var(--or)"></em>مصاريف</span></div></div>' +
         '<div class="c"><small>تنبيهات</small>' +
           (low.length ? low.map(function (x) {

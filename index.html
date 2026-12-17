@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="black">
+<head>
+<meta charset="utf-8">
+<title>ايفون هوم — نظام المحل</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1C1C1E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<div id="print-root"></div>
+<script src="barcode.js?v=1"></script>
+<script src="app.js?v=1"></script>
+<script src="app2.js?v=1"></script>
+<script src="app3.js?v=1"></script>
+<script>
+  window.A.boot();
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  }
+</script>
+</body>
+</html>

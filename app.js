@@ -343,7 +343,7 @@
     for (var i = 6; i >= 0; i--) {
       var d0 = daysAgo(i), d1 = new Date(d0.getTime() + 86400000);
       var st = statsBetween(d0, d1);
-      days.push({ lb: d0.toLocaleDateString("ar-EG-u-nu-latn", { weekday: "short" }), s: st.revenue, e: st.expenses });
+      days.push({ lb: String(d0.getDate()), s: st.revenue, e: st.expenses });
     }
     var max = Math.max(1, Math.max.apply(null, days.map(function (x) { return Math.max(x.s, x.e); })));
     var bars = days.map(function (x) {

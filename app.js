@@ -298,7 +298,7 @@
     var revenue = sum(s, function (x) { return x.total; });
     var cogs = sum(s, function (x) { return sum(x.lines, function (l) { return (l.cost || 0) * (l.qty || 1); }); });
     var items = sum(s, function (x) { return sum(x.lines, function (l) { return l.qty || 1; }); });
-    var exp = db.entries.filter(function (e) { return e.type === "out" && new Date(e.ts) >= from && new Date(e.ts) < to; });
+    var exp = db.entries.filter(function (e) { return e.type === "out" && e.cat !== "بضاعة ومشتريات" && new Date(e.ts) >= from && new Date(e.ts) < to; });
     var expenses = sum(exp, function (e) { return e.amount; });
     var maint = db.maint.filter(function (m) { return m.status === "delivered" && m.deliveredAt && new Date(m.deliveredAt) >= from && new Date(m.deliveredAt) < to; });
     var maintIn = sum(maint, function (m) { return m.price; });

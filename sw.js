@@ -1,4 +1,4 @@
-var CACHE = "iphonehome-v1";
+var CACHE = "iphonehome-v2";
 var ASSETS = ["./", "index.html", "styles.css", "app.js", "app2.js", "app3.js", "barcode.js", "manifest.webmanifest", "icon-192.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));

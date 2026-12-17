@@ -70,7 +70,7 @@ h2{font-size:14px;font-weight:800}
 .k2{grid-template-columns:1.6fr 1fr}
 .c{background:color-mix(in srgb,var(--card) 84%,transparent);backdrop-filter:blur(18px);border:1px solid var(--el);border-radius:var(--r);padding:14px;min-width:0}
 .c small{color:var(--mut);font-size:12px;display:block}
-.c b{display:block;font-size:23px;font-weight:800;letter-spacing:-.6px;margin-top:3px}
+.c b{display:block;font-size:23px;font-weight:800;letter-spacing:-.6px;margin-top:3px;white-space:nowrap}
 .up{color:var(--gr);font-size:12px;font-weight:700}
 .dn{color:var(--rd);font-size:12px;font-weight:700}
 .wn{color:var(--or);font-size:12px;font-weight:700}
@@ -80,7 +80,7 @@ h2{font-size:14px;font-weight:800}
 .bars i{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,var(--bl),var(--pu));min-height:2px}
 .bars i.ex{background:linear-gradient(180deg,var(--or),#FF6B00)}
 .bars-lb{display:flex;gap:8px;margin-top:8px}
-.bars-lb span{flex:1;text-align:center;font-size:10px;color:var(--mut)}
+.bars-lb span{flex:1;min-width:0;text-align:center;font-size:9.5px;color:var(--mut);white-space:nowrap;overflow:hidden}
 .legend{display:flex;gap:14px;font-size:11.5px;color:var(--mut);margin-top:10px}
 .legend em{width:9px;height:9px;border-radius:3px;display:inline-block;margin-inline-end:5px}
 
@@ -202,6 +202,8 @@ select.select option{background:var(--card);color:var(--tx)}
   .side{display:none}
   .main{padding:14px 12px 88px}
   .k4{grid-template-columns:1fr 1fr}
+  .c b{font-size:18px;letter-spacing:-.4px}
+  .c{padding:12px}
   .k2,.pos{grid-template-columns:1fr}
   .cart{position:static;max-height:none}
   .cart-lines{max-height:none}
